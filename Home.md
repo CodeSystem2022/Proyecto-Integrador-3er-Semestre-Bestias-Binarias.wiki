@@ -34,7 +34,7 @@ Para ejecutar la aplicación, se requiere tener instalado Python, así como las 
 - `PIL`: Biblioteca para trabajar con imágenes.
 
 ### Ejecución
-El programa principal se encuentra en el archivo catalogo_peliculas.py. Al ejecutar este archivo, se abrirá la ventana principal de la aplicación, mostrando el catálogo de productos y permitiendo interactuar con él.
+El programa principal se encuentra en el archivo catalogo_productos.py. Al ejecutar este archivo, se abrirá la ventana principal de la aplicación, mostrando el catálogo de productos y permitiendo interactuar con él.
 
 ¡Gracias por visitar nuestro repositorio del proyecto Catalogo de Productos para la tecnicatura! 
 Estamos emocionados de compartir estas implementaciones con ustedes y esperamos que sean de gran utilidad.
